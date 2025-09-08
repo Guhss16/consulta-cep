@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;  
+}
+
+html, body {
+  height: 100vh;         
+  overflow: hidden;
+}
+
+
+body{
+    background-image: url(/img/bgConsultaCep.png);
+    align-items: center;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+
+.block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    border-radius: 20px;
+    gap: 40px;
+    background-color: #D9D9D9;
+    padding: 70px 50px 30px 50px;
+    font-family: "Inter", sans-serif;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.425); 
+}
+
+.block h1{
+    color: #4A4A4A;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.block h2{
+    color: #4A4A4A;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.block input{
+    height: 60px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.2); 
+    padding: 0px 50px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+}
+
+.block input::placeholder{
+    font-size: 15px;
+}
+
+.block button{
+    background-color: #3B83E7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    height: 45px;
+    padding: 10px 80px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.425); 
+}
+
+.block button:hover{
+    background-color: #336FC3; 
+}
+
+.block a{
+    font-size: 12px;
+    text-decoration: none;
+    color: #4a4a4a;
+}
+
+#resultado{
+    color: #4A4A4A;
+    font-size: 18px;
+    text-align: center;
+    line-height: 30px;
+}
+
+@media (max-width: 650px) {
+    body{
+        padding: 0 40px;
+    }
+
+    .block h1{
+        font-size: 35px;
+    }
+
+  
+}

@@ -17,10 +17,11 @@ async function consultaCEP() {
           return response.json();
     }).then(function(data){
         resultado.innerHTML = 
-        "Endereço: " + data.address + "<br>" + 
-        "Cidade: " + data.city + "<br>" + 
-        "Estado: " + data.state + "<br>" + 
-        "DDD: " + data.ddd
+        "<strong>Endereço: </strong>" + data.address + "<br>" + 
+        "<strong>Estado: </strong>" + data.state + "<br>" + 
+        "<strong>Cidade: </strong>" + data.city + "<br>" + 
+        "<strong>Bairro: </strong>" + data.district + "<br>" + 
+        "<strong>DDD: </strong>" + data.ddd
     }).catch(function(error){
         resultado.innerHTML = "Erro: " + error.message;
         
