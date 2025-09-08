@@ -1,7 +1,3 @@
-# 📍 Consulta CEP
-
-![Tela do Projeto](./7ebfd314-36a2-472e-9a74-557b41d96027.png)
-
 Aplicação web minimalista para consultar endereços a partir de um **CEP**.  
 Basta digitar o CEP (sem hífen) e clicar em **Consultar**.  
 
